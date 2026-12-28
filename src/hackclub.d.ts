@@ -18,8 +18,8 @@ declare module "react" {
 
       "hc-button": HcElementProps<{
         slot?: string;
-        size?: string;
-        variant?: "red" | "secondary" | "outline" | "ghost";
+        size?: "sm" | "md" | "lg";
+        variant?: "primary" | "red" | "secondary" | "outline" | "ghost";
       }>;
 
       "hc-footer": HcElementProps<{

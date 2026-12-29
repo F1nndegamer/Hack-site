@@ -1,3 +1,5 @@
+import { NavLink } from "react-router";
+
 type Activity = {
   title: string;
   description: string;
@@ -34,19 +36,23 @@ export default function Home() {
         <hc-container>
           <hc-kicker>Hack Club</hc-kicker>
           <hc-heading level={1} size="display">
-            A place for teen hackers
+            A place for teen hackers, to build{" "}
+            <hc-gradient-text variant="deep">cool things</hc-gradient-text>
           </hc-heading>
-          <hc-heading level={2}>To build cool things</hc-heading>
           <p className="hc-lead">
             We are the hack club at SVS zeist. Every week we (hopefully) come
             together, and make stuff! This can be a website, a game, a robot or
             anything else. You do not need any experience, seriously! We have
             plenty of people who can help you start from absolutely 0
           </p>
+          <NavLink to="/join">
+            <hc-button arrow>Join us!</hc-button>
+          </NavLink>
         </hc-container>
       </hc-section>
       <hc-section>
         <hc-container>
+          <hc-heading level={2}>What we do</hc-heading>
           <div className="cards">
             {Activities.map((activity) => (
               <hc-card key={activity.title}>

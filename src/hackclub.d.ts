@@ -24,6 +24,10 @@ declare module "react" {
         slot?: string;
         size?: "sm" | "md" | "lg";
         variant?: "primary" | "red" | "secondary" | "outline" | "ghost";
+        href?: string;
+        type?: "submit" | "reset" | "button";
+        arrow?: boolean;
+        disabled?: boolean;
       }>;
 
       "hc-footer": HcElementProps<{
@@ -56,7 +60,7 @@ declare module "react" {
         level?: number;
         size?: "display" | "title" | "heading" | "xl" | "lg" | "body";
       }>;
-      "hc-gradient": HcElementProps<{
+      "hc-gradient-text": HcElementProps<{
         variant?: "brand" | "deep" | "rainbow";
         still?: boolean;
       }>;

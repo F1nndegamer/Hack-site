@@ -15,7 +15,7 @@ export default function Navbar() {
 
       <hc-nav-menu label="Discover">
         <NavLink to="/perks">Perks</NavLink>
-        <a href="https://hackclub.com/" target="_blank" rel="noreferer">
+        <a href="https://hackclub.com/" target="_blank" rel="noreferrer">
           Hack Club
         </a>
       </hc-nav-menu>

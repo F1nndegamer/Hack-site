@@ -1,6 +1,10 @@
-import type { HTMLAttributes } from "react";
+import type { DetailedHTMLProps, HTMLAttributes } from "react";
 
-type HcElementProps<P extends object> = HTMLAttributes<HTMLElement> & P;
+type HcElementProps<P extends object> = DetailedHTMLProps<
+  HTMLAttributes<HTMLElement>,
+  HTMLElement
+> &
+  P;
 
 declare module "react" {
   namespace JSX {
@@ -28,6 +32,33 @@ declare module "react" {
 
       "hc-footer-column": HcElementProps<{
         heading: string;
+      }>;
+
+      "hc-card": HcElementProps<{
+        variant?: "surface" | "raised" | "outline" | "image" | "ink";
+        href?: string;
+        image?: string;
+        interactive?: boolean;
+      }>;
+
+      "hc-section": HcElementProps<{
+        tone?: "default" | "surface" | "ink" | "wash" | "grid";
+        compact?: boolean;
+        bleed?: boolean;
+      }>;
+      "hc-container": HcElementProps<{
+        size?: "default" | "prose" | "full";
+      }>;
+      "hc-kicker": HcElementProps<{
+        color?: "red" | "muted" | "inherit";
+      }>;
+      "hc-heading": HcElementProps<{
+        level?: number;
+        size?: "display" | "title" | "heading" | "xl" | "lg" | "body";
+      }>;
+      "hc-gradient": HcElementProps<{
+        variant?: "brand" | "deep" | "rainbow";
+        still?: boolean;
       }>;
     }
   }

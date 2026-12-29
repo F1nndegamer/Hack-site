@@ -64,6 +64,20 @@ declare module "react" {
         variant?: "brand" | "deep" | "rainbow";
         still?: boolean;
       }>;
+      "hc-badge": HcElementProps<{
+        color?:
+          | "red"
+          | "orange"
+          | "yellow"
+          | "green"
+          | "cyan"
+          | "blue"
+          | "purple"
+          | "muted"
+          | "ink";
+        variant?: "solid" | "soft" | "outline";
+        pulse?: boolean;
+      }>;
     }
   }
 }

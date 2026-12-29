@@ -45,9 +45,16 @@ export default function Home() {
             anything else. You do not need any experience, seriously! We have
             plenty of people who can help you start from absolutely 0
           </p>
-          <NavLink to="/join">
-            <hc-button arrow>Join us!</hc-button>
-          </NavLink>
+          <div className="hero-buttons">
+            <NavLink to="/join">
+              <hc-button arrow variant="red">
+                Join us!
+              </hc-button>
+            </NavLink>
+            <NavLink to="/projects">
+              <hc-button arrow>See what we make</hc-button>
+            </NavLink>
+          </div>
         </hc-container>
       </hc-section>
       <hc-section>
@@ -62,6 +69,37 @@ export default function Home() {
             ))}
           </div>
         </hc-container>
+      </hc-section>
+      <hc-section>
+        <hc-card variant="outline">
+          <section className="event-details">
+            <hc-card variant="outline">
+               <div className="event-details_grid">
+                  <div className="event-details_item">
+                    <span className="event-details_label">WHEN</span>
+                    <h3>To be confirmed</h3>
+                    <p>We will see what date works best</p>
+                    <hc-badge color="orange">Soon&trade;</hc-badge>
+                  </div>
+                  <div className="event-details_item">
+                    <span className="event-details_label">TIME</span>
+                    <h3>After school</h3>
+                    <p>Exact time is unconfirmed, it will be about 1.5 hours</p>
+                  </div>
+                  <div className="event-details_item">
+                    <span className="event-details_label">Location</span>
+                    <h3>SVS, Zeist</h3>
+                    <p>Stichtse Vrije school.</p>
+                  </div>
+                  <div className="event-details_item">
+                    <span className="event-details_label">CLASSROOM</span>
+                    <h3>To be announced</h3>
+                    <p>We will share the classroom on Slack</p>
+                  </div>
+               </div>
+            </hc-card>
+          </section>
+        </hc-card>
       </hc-section>
     </>
   );

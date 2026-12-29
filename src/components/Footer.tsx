@@ -4,6 +4,18 @@ export default function Footer() {
   return (
     <hc-footer logo-href="https://hackclub.com">
       <span slot="end" />
+      <span slot="about">
+        Made with ♥ by{" "}
+        <a
+          className="author-link"
+          href="https://f1nn.me"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <hc-gradient-text variant="rainbow">Awen</hc-gradient-text>
+        </a>
+        . No AI used
+      </span>
       <hc-footer-column heading="THIS SITE">
         <NavLink to="/">Home</NavLink>
         <NavLink to="/projects">Projects</NavLink>

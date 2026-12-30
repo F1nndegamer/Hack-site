@@ -27,7 +27,6 @@ export default function Navbar() {
       >
         Join us :D
       </hc-button>
-      <NavLink to="/Join">Projects</NavLink>
     </hc-nav>
   );
 }
